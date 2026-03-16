@@ -1,0 +1,16 @@
+{
+  "127.0.0.1": {
+    "Alias": "j",
+    "Recursos": {
+      "trigo": 4,
+      "tela": 2,
+      "ladrillos": 3,
+      "oro": 16
+    },
+    "Objetivo": {
+      "aceite": 4,
+      "queso": 4,
+      "trigo": 5
+    }
+  }
+}

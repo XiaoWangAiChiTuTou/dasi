@@ -1,0 +1,16 @@
+{
+  "127.0.0.1": {
+    "Alias": "jackson",
+    "Recursos": {
+      "madera": 2,
+      "trigo": 2,
+      "piedra": 3,
+      "oro": 18
+    },
+    "Objetivo": {
+      "ladrillos": 5,
+      "arroz": 4,
+      "madera": 3
+    }
+  }
+}
